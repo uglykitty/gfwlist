@@ -4582,4 +4582,12 @@ iipdigital.usembassy.gov
 @@||cdn-china.ampproject.org
 @@||redirector.gvt1.com
 !################Whitelist End##################
+!###############Custom List Start###############
+||opencode.ai
+||newsbreak.com
+||x1hub.com
+||qoocdn.com
+||paypal.com
+||oaiusercontent.com
+!################Custom List End################
 !---------------------EOF-----------------------
